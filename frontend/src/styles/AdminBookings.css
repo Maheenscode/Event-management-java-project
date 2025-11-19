@@ -1,0 +1,60 @@
+/* Booking Page Content Layout */
+.booking-content {
+  padding: 2rem;
+  margin-top: 100px; /* to avoid overlap with fixed navbar */
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Booking Card */
+.booking-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+/* Heading */
+.booking-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* No Bookings Message */
+.no-bookings {
+  color: #888;
+  font-size: 1rem;
+  text-align: center;
+}
+
+/* Table Wrapper for overflow */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Booking Table Styling */
+.booking-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.booking-table thead {
+  background-color: #f8c8dc;
+  color: #fff;
+}
+
+.booking-table th,
+.booking-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.booking-table tbody tr:hover {
+  background-color: #fef1f4;
+}

@@ -1,0 +1,63 @@
+.homepage-container {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff5f0;
+    min-height: 100vh;
+  }
+  
+  .navbar-homepage {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .logo-homepage {
+    font-weight: bold;
+    font-size: 1.2rem;
+    font-family: 'Pacifico', cursive;
+  }
+  
+  .nav-links-homepage a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .profile-icon-homepage {
+    width: 24px;
+    height: 24px;
+    background-color: lightgray;
+    border-radius: 50%;
+  }
+  
+  .hero-section-homepage {
+    position: relative;
+    text-align: center;
+  }
+  
+  .hero-image-homepage {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  .cta-button-homepage {
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    font-size: 1.8rem;
+    max-width: 400px;
+    width: 80%;
+    background-color: #fcfcfc;
+    color: rgb(25, 23, 23);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  

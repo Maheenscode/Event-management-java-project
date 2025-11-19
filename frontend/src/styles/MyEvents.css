@@ -1,0 +1,108 @@
+/* MyEvents.css */
+
+/* Centering the content and giving it a pink theme */
+.my-events-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* Title styling */
+.MyEvents-title {
+  color: #cc3366;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Loading and error message styling */
+.loading-message {
+  color: #f06292;
+  font-size: 18px;
+}
+
+.error-message {
+  color: #e53935;
+  font-size: 18px;
+}
+
+/* Card styling */
+.custom-card {
+  background-color: #fff;
+  border-radius: 10px;
+  border: 1px solid #f06292;
+  transition: transform 0.3s, box-shadow 0.3s;
+  padding: 30px; /* Added padding inside the card for more space */
+  margin-bottom: 20px; /* Added space below each card */
+  width: 60%; /* Slightly reduced width of cards */
+  margin: 0 auto; /* Center the cards horizontally */
+}
+
+/* Hover effect for cards */
+.custom-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Card title styling */
+.custom-card-title {
+  color: #cc3366;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+.dropdown-container {
+  margin-bottom: 15px;
+}
+
+.dropdown-container label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.dropdown-container select {
+  padding: 5px;
+  border-radius: 5px;
+}
+
+/* Table headers styling */
+th {
+  padding: 12px;
+  background-color: #f06292;
+  color: white;
+  text-align: center;
+  border: 1px solid #f06292;
+}
+
+/* Table data styling */
+td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #f06292;
+}
+
+/* Action button styling */
+.custom-btn {
+  padding: 10px 20px;
+  background-color: #f06292;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  margin-top: 15px; /* Added margin above the button for separation */
+}
+
+.custom-btn:hover {
+  background-color: #d84e75;
+}
+
+/* General row styling */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.col-md-4 {
+  margin-bottom: 20px;
+  max-width: 300px; /* Limit the width of each card */
+}

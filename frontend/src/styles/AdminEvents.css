@@ -1,0 +1,51 @@
+.manage-events-container {
+    background-color: white;
+    padding: 2rem;
+    max-width: 90%;
+    margin: 2rem auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+
+  .manage-events-container h1 {
+    color: #cc3366;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  
+  .events-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff0f5;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  .events-table th, .events-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .events-table th {
+    background-color: lightpink;
+    color: #333;
+  }
+  
+  .status.pending {
+    color: orange;
+    font-weight: bold;
+  }
+  
+  .status.success {
+    color: green;
+    font-weight: bold;
+  }
+  
+  .status.cancelled {
+    color: red;
+    font-weight: bold;
+  }

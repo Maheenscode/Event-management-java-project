@@ -1,0 +1,51 @@
+/* styles/roleSelector.css */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe0f0, #e0c3fc);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .role-selector-container {
+    text-align: center;
+    background: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+  }
+  
+  .main-title {
+    font-size: 2.2em;
+    color: #d63384;
+    margin-bottom: 10px;
+  }
+  
+  .tagline {
+    font-size: 1em;
+    color: #6c63ff;
+    margin-bottom: 25px;
+  }
+  
+  .role-dropdown {
+    padding: 12px 18px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background-color: #ffcce0;
+    color: #4a4a4a;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s ease;
+  }
+  
+  .role-dropdown:hover {
+    background-color: #ffb3d9;
+  }
+  
+  .login-wrapper {
+    margin-top: 20px;
+  }

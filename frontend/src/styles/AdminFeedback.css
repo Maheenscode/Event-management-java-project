@@ -1,0 +1,55 @@
+.admin-feedback-container {
+    padding: 20px;
+    background-color: #fff0f5;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .feedback-title {
+    color: #cc3366;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .feedback-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffeef3;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  .feedback-table th,
+  .feedback-table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #f4c2c2;
+  }
+  
+  .feedback-table th {
+    background-color: #f8c8dc;
+    color: #333;
+  }
+  
+  .reply-input {
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 90%;
+  }
+  
+  .submit-button {
+    padding: 8px 14px;
+    background-color: lightpink;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .submit-button:hover {
+    background-color: #ffb6c1;
+  }

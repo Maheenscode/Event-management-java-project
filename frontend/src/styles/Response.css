@@ -1,0 +1,23 @@
+Response.css
+
+.booking-response-container {
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.booking-details {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.booking-details p {
+    margin: 10px 0;
+}
+
+.booking-details strong {
+    color: #333;
+}
